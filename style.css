@@ -1,0 +1,81 @@
+/* * PORTFOLIO CUSTOM STYLESHEET (2026)
+ * Extends Tailwind CSS with custom AI-themed UI/UX elements
+ */
+
+/* --- CUSTOM TRANSITIONS & SMOOTH SCROLLING --- */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* --- AI GRADIENT TEXT & ANIMATION --- */
+.gradient-text {
+    background: linear-gradient(135deg, #3B82F6, #8B5CF6, #EC4899);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientShift 8s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- CYBERPUNK / AI GLOW EFFECTS --- */
+.glow-effect {
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glow-effect:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px -5px rgba(139, 92, 246, 0.3), 
+                0 8px 10px -6px rgba(59, 130, 246, 0.3);
+}
+
+/* --- SKILL BARS PRESENTATION STATE --- */
+#skills .w-full > div {
+    width: 0%; /* Initial state before JavaScript observer overrides it */
+    transition: width 1.5s cubic-bezier(0.1, 1, 0.1, 1);
+}
+
+/* --- FORM INPUT GLOW --- */
+input:focus, textarea:focus {
+    box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.4);
+    border-color: #8B5CF6 !important;
+}
+
+/* --- CUSTOM SCROLLBAR AESTHETIC --- */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.dark ::-webkit-scrollbar-track {
+    background: #0F172A;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+    background: #334155;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94A3B8;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}
